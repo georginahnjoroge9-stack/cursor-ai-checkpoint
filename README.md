@@ -15,7 +15,7 @@ This project fixes layout issues, adds responsive design, smooth hover animation
 - Fixed width, not responsive  
 - Buttons not fully interactive  
 
-![Before Screenshot](screenshots/before.png)
+
 
 ---
 
@@ -28,7 +28,7 @@ This project fixes layout issues, adds responsive design, smooth hover animation
 - Buttons with pointer cursor and smooth hover transitions  
 - Staggered fade-in animation for multiple cards  
 
-![After Screenshot](screenshots/after.png)
+
 
 ---
 
@@ -54,4 +54,5 @@ JavaScript
 
 created by:Georgina Anne
 Email:georginahnjoroge9@gmail.com
+
 
